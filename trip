@@ -1,0 +1,7 @@
+mkdir , cd , git init ,echo"">> , git add . , git commit -m"";            git merge feature
+
+git stash save"" , git checkout , git stash apply , git commit -m"" , git checkout , git stash list
+
+git clone , cd status , git remote -v 
+
+git checkout main , do changes , git fetch origin , git diff main origin / main , git rebase origin/main
